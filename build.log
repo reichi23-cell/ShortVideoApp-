@@ -1,0 +1,9 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -workspace ios/ShortVideoApp.xcworkspace -scheme ShortVideoApp -configuration Debug -destination id=43669F0F-8607-4E8F-B38A-84FA252B0914
+
+2026-05-15 10:57:56.536 xcodebuild[8961:5555632] Writing error result bundle to /var/folders/w9/3jsymw0s1sg5d5swx2fr8j_00000gn/T/ResultBundle_2026-15-05_10-57-0056.xcresult
+xcodebuild: error: Unable to find a destination matching the provided destination specifier:
+		{ id:43669F0F-8607-4E8F-B38A-84FA252B0914 }
+
+	Ineligible destinations for the "ShortVideoApp" scheme:
+		{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device, error:iOS 26.2 is not installed. Please download and install the platform from Xcode > Settings > Components. }
